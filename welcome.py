@@ -1,9 +1,9 @@
-###########################################
-# KIEFRAME                                #
-# AN OPEN-SOURCE TWEENING SOFTWARE BY AP3 #
-# DO NOT USE THIS CODE WITHOUT CREDIT     #
-# FREE USE OF THIS CODE IS ALLOWED        #
-###########################################
+########################################################
+# KIEFRAME                                             #
+# THIS PROJECT IS FREE UNDER THE GPLP-3.0 LICENSE      #
+# LEARN MORE ABOUT IT AT https://fsf.org               #
+# KIEFRAME MADE BY AP3 - https://thethreedev.github.io #
+########################################################
 
 import customtkinter as ctk
 from projects import show_projects
