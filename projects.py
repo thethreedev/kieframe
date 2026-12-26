@@ -14,5 +14,5 @@ def show_projects(app):
 
     app.title("Kieframe | Projects")
 
-    next_label = ctk.CTkLabel(app, text="Next window")
-    next_label.place(relx=0.5, rely=0.5, anchor="center")
+    next_label = ctk.CTkLabel(app, text="Projects")
+    next_label.place(relx=0.5, rely=0, anchor="n")
