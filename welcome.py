@@ -19,7 +19,7 @@ def show_welcome(app):
     explanation = ctk.CTkLabel(
         app,
         text="Kieframe is open-source tweening software, \n that gives you creative freedom with no restrictions!",
-        font=("Verdana", 17),
+        font=("Verdana", 13),
         justify="center",
     )
     explanation.place(relx=0.5, rely=0.5, anchor="center")
