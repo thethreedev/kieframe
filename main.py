@@ -10,11 +10,20 @@ import customtkinter as ctk
 app = ctk.CTk()
 app.title("Welcome to Kieframe")
 app.geometry("700x560")
-app.grid_columnconfigure(0, weight=1)
 
-welcomeLabelEntry = ctk.CTkLabel(app, text="Welcome To Kieframe!", font=("Verdana", 20))
-welcomeLabelEntry.pack(padx=10, pady=30)
+welcomeLabelEntry = ctk.CTkLabel(
+    app,
+    text="Welcome To Kieframe!",
+    font=("Verdana", 20),
+)
+welcomeLabelEntry.place(relx=0.5, rely=0.4, anchor="center")
 
-welcomeExplanationText = ctk.CTkLabel(app, text="Kieframe is an open-source tweening software, \n that lets you create freely, with no paywalls and restrictions!", font=("Verdana", 17))
-welcomeExplanationText.pack(padx=10, pady=20)
+welcomeExplanationText = ctk.CTkLabel(
+    app,
+    text="Kieframe is an open-source tweening software,\nthat lets you create freely, with no paywalls and restrictions!",
+    font=("Verdana", 17),
+    justify="center",
+)
+welcomeExplanationText.place(relx=0.5, rely=0.5, anchor="center")
+
 app.mainloop()
