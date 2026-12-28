@@ -5,8 +5,10 @@
 # KIEFRAME MADE BY AP3 - https://thethreedev.github.io #
 ########################################################
 
-
 import customtkinter as ctk
+
+def new_project():
+    print("new proj")
 
 def show_projects(app):
     for widget in app.winfo_children():
@@ -14,5 +16,8 @@ def show_projects(app):
 
     app.title("Kieframe | Projects")
 
-    next_label = ctk.CTkLabel(app, text="Projects")
+    next_label = ctk.CTkLabel(app, text="Projects", font=("Verdana", 16))
     next_label.place(relx=0.5, rely=0, anchor="n")
+
+    newbutton = ctk.CTkButton(app, text="new", command="new_project")
+    newbutton.place(relx=0.05, rely=0.01, anchor="n")

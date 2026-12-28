@@ -10,7 +10,7 @@ from welcome import show_welcome
 
 app = ctk.CTk()
 app.title("Welcome to Kieframe")
-app.geometry("700x560")
+app.geometry("900x600")
 
 show_welcome(app)
 
