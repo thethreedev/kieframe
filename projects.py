@@ -20,4 +20,4 @@ def show_projects(app):
     next_label.place(relx=0.5, rely=0, anchor="n")
 
     newbutton = ctk.CTkButton(app, text="new", command="new_project")
-    newbutton.place(relx=0.05, rely=0.01, anchor="n")
+    newbutton.place(relx=0.095, rely=0.01, anchor="n")
